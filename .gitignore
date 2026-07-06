@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Configuración local de VS Code
+.vscode/
+
+# Logs de error de npm
+*.log
+npm-debug.log*
+
+
